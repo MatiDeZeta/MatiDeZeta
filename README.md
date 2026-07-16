@@ -7,8 +7,26 @@
 
   <br />
 
+  <a href="https://www.matidz.dev/">
+    <img
+      src="https://img.shields.io/badge/matidz.dev-E6EDF3?style=for-the-badge&logo=vercel&logoColor=0D1117&labelColor=21262D"
+      alt="matidz.dev"
+    />
+  </a>
+
+  <br /><br />
+
+  <a href="https://www.matidz.dev/">
+    <img
+      src="https://lanyard.cnrad.dev/api/550033772280807453?theme=dark&bg=0D1117&borderRadius=12px&animated=true&hideDiscrim=true&idleMessage=somewhere%20offline"
+      alt="presence"
+    />
+  </a>
+
+  <br /><br />
+
   <img
-    src="https://streak-stats.demolab.com?user=MatiDeZeta&theme=github-dark&hide_border=true&background=0D1117&ring=E6EDF3&fire=FFFFFF&currStreakNum=FFFFFF&sideNums=C9D1D9&currStreakLabel=E6EDF3&sideLabels=8B949E&dates=8B949E"
+    src="https://streak-stats.demolab.com?user=MatiDeZeta&hide_border=true&background=0D1117&border=30363D&stroke=30363D&ring=E6EDF3&fire=FFFFFF&currStreakNum=FFFFFF&sideNums=C9D1D9&currStreakLabel=E6EDF3&sideLabels=8B949E&dates=8B949E"
     alt=""
   />
 
