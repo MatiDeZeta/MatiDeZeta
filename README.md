@@ -5,38 +5,7 @@
     alt=""
   />
 
-  <img
-    src="https://capsule-render.vercel.app/api?type=soft&color=0:21262D,100:161B22&height=80&section=header"
-    width="85%"
-    alt=""
-  />
-
-  <br /><br />
-
-  <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=MatiDeZeta&bg_color=0D1117&color=3FB950&line=238636&point=58A6FF&area=true&hide_border=true&custom_title=%20"
-    width="100%"
-    alt=""
-  />
-
-  <br /><br />
-
-  <table>
-    <tr>
-      <td>
-        <img
-          src="https://github-readme-stats.vercel.app/api?username=MatiDeZeta&show_icons=true&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=3FB950&icon_color=3FB950&text_color=C9D1D9&ring_color=238636"
-          alt=""
-        />
-      </td>
-      <td>
-        <img
-          src="https://github-readme-stats.vercel.app/api/top-langs/?username=MatiDeZeta&layout=compact&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=3FB950&text_color=C9D1D9"
-          alt=""
-        />
-      </td>
-    </tr>
-  </table>
+idk)?
 
   <br />
 
