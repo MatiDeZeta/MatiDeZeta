@@ -18,7 +18,7 @@
 
   <a href="https://discord.com/users/550033772280807453">
     <img
-      src="https://lanyard.cnrad.dev/api/550033772280807453?theme=dark&bg=161B22&borderRadius=16px&animated=true&animatedDecoration=true&showDisplayName=true&hideActivity=whenNotUsed&idleMessage=currently%20offline&v=1"
+      src="https://lanyard.cnrad.dev/api/550033772280807453?theme=dark&bg=transparent&borderRadius=16px&animated=true&animatedDecoration=true&showDisplayName=true&hideActivity=whenNotUsed&idleMessage=currently%20offline&v=1"
       width="435"
       alt="Discord presence"
     />
