@@ -7,18 +7,8 @@
 
   <br />
 
-  <a href="https://www.matidz.dev/">
-    <img
-      src="https://img.shields.io/badge/matidz.dev-E6EDF3?style=for-the-badge&logo=vercel&logoColor=0D1117&labelColor=21262D"
-      alt="matidz.dev"
-    />
-  </a>
-  <a href="https://www.youtube.com/@matidz-files">
-    <img
-      src="https://img.shields.io/badge/@matidz--files-E6EDF3?style=for-the-badge&logo=youtube&logoColor=0D1117&labelColor=21262D"
-      alt="YouTube"
-    />
-  </a>
+  <a href="https://www.matidz.dev/"><img src="https://img.shields.io/badge/matidz.dev-E6EDF3?style=for-the-badge&logo=vercel&logoColor=0D1117&labelColor=21262D" alt="matidz.dev" /></a>
+  <a href="https://www.youtube.com/@matidz-files"><img src="https://img.shields.io/badge/@matidz--files-E6EDF3?style=for-the-badge&logo=youtube&logoColor=0D1117&labelColor=21262D" alt="YouTube" /></a>
 
   <br /><br />
 
