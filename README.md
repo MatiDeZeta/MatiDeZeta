@@ -16,10 +16,11 @@
 
   <br /><br />
 
-  <a href="https://www.matidz.dev/">
+  <a href="https://discord.com/users/550033772280807453">
     <img
-      src="https://lanyard.cnrad.dev/api/550033772280807453?theme=dark&bg=0D1117&borderRadius=12px&animated=true&hideDiscrim=true&idleMessage=somewhere%20offline"
-      alt="presence"
+      src="https://lanyard.cnrad.dev/api/550033772280807453?theme=dark&bg=161B22&borderRadius=16px&animated=true&animatedDecoration=true&showDisplayName=true&hideActivity=whenNotUsed&idleMessage=currently%20offline&v=1"
+      width="435"
+      alt="Discord presence"
     />
   </a>
 
