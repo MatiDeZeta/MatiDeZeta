@@ -60,7 +60,6 @@
   <a href="https://github.com/MatiDeZeta/gtaw-oldhud"><img src="https://github-stats-extended.vercel.app/api/pin/?username=MatiDeZeta&repo=gtaw-oldhud&bg_color=0D1117&title_color=E6EDF3&text_color=8B949E&icon_color=E6EDF3&border_color=30363D&border_radius=12&description_lines_count=3" width="400" alt="gtaw-oldhud" /></a>
   <a href="https://github.com/MatiDeZeta/GitHuBot"><img src="https://github-stats-extended.vercel.app/api/pin/?username=MatiDeZeta&repo=GitHuBot&bg_color=0D1117&title_color=E6EDF3&text_color=8B949E&icon_color=E6EDF3&border_color=30363D&border_radius=12&description_lines_count=3" width="400" alt="GitHuBot" /></a>
   <a href="https://github.com/MatiDeZeta/gtaw-siren-panel"><img src="https://github-stats-extended.vercel.app/api/pin/?username=MatiDeZeta&repo=gtaw-siren-panel&bg_color=0D1117&title_color=E6EDF3&text_color=8B949E&icon_color=E6EDF3&border_color=30363D&border_radius=12&description_lines_count=3" width="400" alt="gtaw-siren-panel" /></a>
-  <a href="https://github.com/MatiDeZeta/GTAWorld-LOGParser"><img src="https://github-stats-extended.vercel.app/api/pin/?username=MatiDeZeta&repo=GTAWorld-LOGParser&bg_color=0D1117&title_color=E6EDF3&text_color=8B949E&icon_color=E6EDF3&border_color=30363D&border_radius=12&description_lines_count=3" width="400" alt="GTAWorld-LOGParser" /></a>
 
   <br />
 
