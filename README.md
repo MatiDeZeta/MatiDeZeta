@@ -10,6 +10,7 @@
   <a href="https://www.matidz.dev/"><img src="https://img.shields.io/badge/matidz.dev-E6EDF3?style=for-the-badge&logo=vercel&logoColor=E6EDF3&labelColor=21262D" alt="matidz.dev" /></a>
   <a href="https://www.youtube.com/@matidz-files"><img src="https://img.shields.io/badge/@matidz--files-E6EDF3?style=for-the-badge&logo=youtube&logoColor=E6EDF3&labelColor=21262D" alt="YouTube" /></a>
 
+  <a href="https://discord.gg/n7sfKhAY9h"><img src="https://img.shields.io/badge/Discord-E6EDF3?style=for-the-badge&logo=discord&logoColor=E6EDF3&labelColor=21262D" alt="Discord" /></a>
   <a href="https://patreon.com/MatiDZ"><img src="https://img.shields.io/badge/Patreon-E6EDF3?style=for-the-badge&logo=patreon&logoColor=E6EDF3&labelColor=21262D" alt="Patreon" /></a>
   <a href="https://shop.matidz.dev/"><img src="https://img.shields.io/badge/Shop-E6EDF3?style=for-the-badge&logo=payhip&logoColor=E6EDF3&labelColor=21262D" alt="Shop" /></a>
   <a href="https://forum.cfx.re/u/mati_dz"><img src="https://img.shields.io/badge/Cfx%20Forum-E6EDF3?style=for-the-badge&logo=fivem&logoColor=E6EDF3&labelColor=21262D" alt="Cfx Forum" /></a>
